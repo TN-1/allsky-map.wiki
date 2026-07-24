@@ -28,7 +28,7 @@ An interactive script [install.sh](file:///home/hamish/git/allsky-map/services/i
    sudo bash install.sh
    ```
 3. The script will guide you through interactive prompts:
-   - **Server Base URL:** The address of your Allsky Map web application (e.g. `https://map.example.com`).
+   - **Server Base URL:** The address of your Allsky Map web application (e.g. `https://allsky-map.com`).
    - **API Key:** The unique camera client API Key generated on the map frontend (should match the format `allsky_live_<uuid>`).
    - **Camera metadata:** Camera name, owner name/handle (optional), latitude, longitude, and optional camera website URL.
    - **Image path detection:** The installer searches for a local `/etc/indi-allsky/flask.json` to extract the correct path for `latest.jpg`. If it cannot find it, you will be prompted for your image directory.
@@ -97,7 +97,7 @@ sudo nano /etc/allsky-map/ping.conf
 
 Inside `/etc/allsky-map/ping.conf`, set your parameters:
 ```ini
-API_URL="https://map.example.com/api/ping"
+API_URL="https://allsky-map.com/api/ping"
 API_KEY="allsky_live_YOUR_UUID_HERE"
 
 CAMERA_NAME="My Camera Name"
